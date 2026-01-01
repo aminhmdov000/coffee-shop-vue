@@ -1,0 +1,128 @@
+        <div class="menu">
+        <div class="menu1">
+            <div class="container">
+                    <img src="c:\Users\aminh\Downloads\cup-coffee-table-grey-background.jpg" width="250px" height="200px" alt="" class="img">
+                    <div class="coffee">
+                        <h2>Americano</h2>
+                        <p>Ingredients: <br> 2 shots espresso, 1/4 hot water</p>
+                        <p>Price: 5$</p>
+                    </div>
+                </div>
+            <div class="container">
+                    <img src="c:\Users\aminh\Downloads\aerial-view-latte-art.jpg" width="250px" height="200px" alt="" class="img">
+                    <div class="coffee">
+                        <h2>Latte</h2>
+                        <p>Ingredients: <br> a shot of espresso, steamed milk and foam</p>
+                        <p>Price: 6$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir.jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Coffee Breve</h2>
+                        <p>Ingredients: <br> 1 shot of espresso + 3 oz. of steamed half-and-half + 1 cm of foam.</p>
+                        <p>Price: 6$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (1).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Cafe Au Lait</h2>
+                        <p>Ingredients: <br> Parts Freshly Brewed Coffee<br>Part Milk of Your Choice</p>
+                        <p>Price: 6.50$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\images.jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Vienna Coffee</h2>
+                        <p>Ingredients: <br> 1 cup strong brewed coffee <br> 2-3 tbsp heavy cream <br> whipped 1 tsp sugar or sweetener <br> 1/2 tsp vanilla extract <br> Shaved chocolate or cocoa powder</p>
+                        <p>Price: 7$</p>
+                    </div>
+            </div>
+        </div>
+        <div class="menu1">
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\images (1).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Irish Coffee</h2>
+                        <p>Ingredients: <br>50 ml Irish Whiskey <br>120 ml Hot coffee <br>50 ml Fresh cream <br>1 teaspoon Sugar</p>
+                        <p>Price: 8$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\top-view-cup-cappuccino-with-cookies-book-table.jpg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Cappuccino</h2>
+                        <p>Ingredients: <br> one third espresso <br> one third steamed milk <br> and one third foam</p>
+                        <p>Price: 6$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (2).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Espresso</h2>
+                        <p>Ingredients: <br> 1/2 cup ground coffee <br> 1-1/2 cups cold water <br> Lemon twists, optional.</p>
+                        <p>Price: 6$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (3).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Flat White Coffee</h2>
+                        <p>Ingredients: <br> a double shot of espresso<br>microfoam</p>
+                        <p>Price: 7.50$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (4).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Glace Coffee</h2>
+                        <p>Ingredients: <br>1 cup of a strong brewed dark roast coffee, cooled <br>1-2 teaspoons sugar <br>Ice cubes <br>1/2 oz chocolate syrup <br>1/4 cup heavy cream</p>
+                        <p>Price: 7.50$</p>
+                    </div>
+            </div>
+        </div>
+        <div class="menu1">
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (5).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Corretto</h2>
+                        <p>Ingredients:<br>a shot of espresso with a small amount of liquor<br>sometimes sambuca or brandy</p>
+                        <p>Price: 7$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\lungo-kahve-nedir-nasil-yapilir-c97a38a8-fa32-45fa-8dbb-3d7d788fd76e.jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Lungo</h2>
+                        <p>Ingredients:<br> 7-10 grams of freshly roasted coffee beans <br>Hot water <br>Espresso machine <br>Burr grinder</p>
+                        <p>Price: 6$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (6).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Macchiato</h2>
+                        <p>Ingredients: <br>Shot Espresso <br>3/4 Cup Milk <br></p>
+                        <p>Price: 7$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (7).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Iced Coffee</h2>
+                        <p>Ingredients: <br> 1 cup ice cubes <br> 1 cup cold brew coffee <br> 2 tablespoons salted caramel syrup <br> ⅓ cup whole milk</p>
+                        <p>Price: 7$</p>
+                    </div>
+            </div>
+            <div class="container">
+                <img src="c:\Users\aminh\Downloads\indir (8).jpeg" width="250px" height="200px" alt="" class="img">
+                <div class="coffee">
+                        <h2>Mocha</h2>
+                        <p>Ingredients: <br> Shot Espresso <br>Cup Milk of Your Choice <br>Tbsps Chocolate Sauce <br>Whipped Cream <br>Chocolate shavings</p>
+                        <p>Price: 6.50$</p>
+                    </div>
+            </div>
+        </div>
+    </div>
